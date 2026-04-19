@@ -2,6 +2,11 @@
 
 Bu proje, Linux sistemler için geliştirilmiş gerçek zamanlı bir kaynak izleme masaüstü uygulamasıdır. Çekirdek (kernel) tabanlı sistem verilerini okuyarak modern ve anlaşılır bir kullanıcı arayüzü sunar.
 
+<div align="center">
+  <img src="./images/Picture1.png" width="48%" />
+  <img src="./images/Picture2.png" width="48%" />
+</div>
+
 ## 🚀 Projenin Amacı ve Özellikleri
 Terminal üzerinden karmaşık çıktılarla uğraşmak yerine; sisteminizin CPU, RAM, Disk I/O ve Ağ trafiğini grafiksel ve dinamik bir biçimde görüntülemenizi sağlamak amacıyla geliştirilmiştir.
 
